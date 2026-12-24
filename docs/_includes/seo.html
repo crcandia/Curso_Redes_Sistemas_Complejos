@@ -86,17 +86,17 @@
       "parentOrganization": {
         "@id": {{ site_base | append: '#institution' | jsonify }}
       },
-      "knowsAbout": {{ site.seo.keywords | jsonify }},
-      "sameAs": [
-        {{ site.author.url | jsonify }},
-        {{ site.repository_url | jsonify }}
-      ]
+      "knowsAbout": {{ site.seo.keywords | jsonify }}
     },
     {
       "@type": "Person",
-      "@id": {{ site_base | append: '#author' | jsonify }},
-      "name": {{ site.author.name | jsonify }},
+      "@id": "https://crcandia.com/#cristian-candia",
+      "name": "Cristian Candia",
+      "alternateName": ["Cristian Candia Vallejos", "Cristian Esteban Candia Vallejos", "Cristian Candia-Castro Vallejos", "Cristian Candia-Castro", "Cristian Candia Castro", "Cristián Candia", "Dr. Cristian Candia"],
+      "honorificPrefix": "Dr.",
+      "honorificSuffix": "PhD",
       "url": {{ site.author.url | jsonify }},
+      "sameAs": ["https://www.udd.cl/persona/cristian-candia/", "https://orcid.org/0000-0002-9654-543X", "https://scholar.google.com/citations?user=oQ9KiDUAAAAJ&hl=en", "https://www.linkedin.com/in/cristian-candia-castro-ph-d-04040251/", "https://criss-lab.com/author/cristian-candia/"],
       "jobTitle": "Profesor e investigador en ciencia de redes",
       "knowsAbout": {{ site.seo.keywords | jsonify }},
       "affiliation": [
@@ -140,7 +140,7 @@
     "@id": {{ site_base | append: '#organization' | jsonify }}
   },
   "author": {
-    "@id": {{ site_base | append: '#author' | jsonify }}
+    "@id": "https://crcandia.com/#cristian-candia"
   },
   "dateModified": {{ site.time | date_to_xmlschema | jsonify }},
   "keywords": {{ keywords | join: ', ' | jsonify }},
@@ -186,7 +186,7 @@
     "@id": {{ site_base | append: '#organization' | jsonify }}
   },
   "creator": {
-    "@id": {{ site_base | append: '#author' | jsonify }}
+    "@id": "https://crcandia.com/#cristian-candia"
   },
   "hasCourseInstance": {
     "@type": "CourseInstance",
@@ -195,7 +195,7 @@
     "startDate": {{ site.course.start_date | jsonify }},
     "endDate": {{ site.course.end_date | jsonify }},
     "instructor": {
-      "@id": {{ site_base | append: '#author' | jsonify }}
+      "@id": "https://crcandia.com/#cristian-candia"
     }
   },
   "hasPart": [
@@ -236,7 +236,7 @@
     "@id": {{ site_base | append: '#organization' | jsonify }}
   },
   "creator": {
-    "@id": {{ site_base | append: '#author' | jsonify }}
+    "@id": "https://crcandia.com/#cristian-candia"
   },
   "offers": {
     "@type": "Offer",
@@ -276,7 +276,7 @@
     "@id": {{ site_base | append: '#organization' | jsonify }}
   },
   "creator": {
-    "@id": {{ site_base | append: '#author' | jsonify }}
+    "@id": "https://crcandia.com/#cristian-candia"
   },
   "isAccessibleForFree": true
 }
